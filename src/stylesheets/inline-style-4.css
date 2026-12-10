@@ -1,0 +1,12 @@
+.oqQ_tc { width: 100%; position: absolute; inset: 0px; }
+.ncwa_1 { width: 100%; height: auto; position: relative; }
+.Fp6Vv9 { width: 100%; position: relative; }
+body:not(.device-mobile-optimized) .VMOCps, :host(:not(.device-mobile-optimized)) .VMOCps { margin-left: calc((100% - var(--site-width))/2); width: var(--site-width); }
+.CgaiEw .VMOCps { background-color: var(--screenwidth-corvid-border-color,rgba(var(--brd,var(--color_15,color_15)),var(--alpha-brd,1))); position: absolute; inset: 0px; }
+.CgaiEw .PrUGs_ { top: var(--brw,0); right: var(--brw,0); bottom: var(--brw,0); left: var(--brw,0); background-color: var(--screenwidth-corvid-background-color,rgba(var(--bg,var(--color_11,color_11)),var(--alpha-bg,1))); position: absolute; }
+.CgaiEw .Ij4Qxw { pointer-events: none; background-image: url("images/288be4d3-a46d-4a2a-9791-5183b40bae9d.png"); background-repeat: no-repeat; position: absolute; top: -15px; bottom: -15px; }
+.CgaiEw .jDRRnl { background-position: 0px 0px; width: 50px; left: -15px; }
+.CgaiEw .GfJcU_ { background-position: 100% 0px; width: 50px; right: -15px; }
+.CgaiEw .fMOhBl { background-position: center top; left: 35px; right: 35px; }
+body.device-mobile-optimized .CgaiEw .VMOCps, :host(.device-mobile-optimized) .CgaiEw .VMOCps { left: 10px; right: 10px; }
+body.device-mobile-optimized .CgaiEw .Ij4Qxw, :host(.device-mobile-optimized) .CgaiEw .Ij4Qxw { display: none; }

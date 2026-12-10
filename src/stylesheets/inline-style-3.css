@@ -1,0 +1,35 @@
+body:not(.responsive) .Y3K28_ { overflow-x: clip; }
+:root:active-view-transition .Y3K28_ { view-transition-name: page-group; }
+@media (forced-colors: active) {
+}
+@media (forced-colors: active) {
+}
+@supports ((-webkit-appearance:none)) and (stroke-color:transparent) {
+  ._v6ohL > * > :first-child { vertical-align: top; }
+}
+@supports (-webkit-touch-callout:none) {
+  ._v6ohL > * > :first-child { vertical-align: top; }
+}
+.N8MGzv { overflow-wrap: break-word; text-align: start; pointer-events: none; min-height: var(--min-height); min-width: var(--min-width); direction: var(--text-direction); mix-blend-mode: var(--blendMode,normal); text-transform: var(--textTransform,"none"); text-shadow: var(--textOutline,0px 0px transparent),var(--textShadow,0px 0px transparent); }
+.N8MGzv > * { pointer-events: auto; }
+.N8MGzv h1, .N8MGzv h2, .N8MGzv h4, .N8MGzv h5, .N8MGzv h6 { margin-block: 0px; margin: 0px; }
+@media (forced-colors: active) {
+}
+.qe3oTb { pointer-events: none; white-space: nowrap; padding: 0px; overflow: hidden; }
+.CNHfeA { width: 100%; position: absolute; inset: 0px; }
+.G6vvJF { width: 100%; height: auto; position: relative; }
+.ZgDNL8 { width: 100%; position: relative; }
+body:not(.device-mobile-optimized) ._c_gnD, :host(:not(.device-mobile-optimized)) ._c_gnD { margin-left: calc((100% - var(--site-width))/2); width: var(--site-width); }
+.HQtdHX ._c_gnD { position: absolute; inset: 0px; }
+.w4DepW { direction: var(--direction); }
+.w4DepW .tN_ggS .re13Ik { display: var(--item-display); width: var(--item-size); height: var(--item-size); margin-inline: var(--item-margin-inline); margin-block: var(--item-margin-block); }
+.w4DepW .tN_ggS .re13Ik:last-child { margin-block: 0px; margin-inline: 0px; }
+.w4DepW .tN_ggS .re13Ik .twXk19 { display: block; }
+.w4DepW .tN_ggS .re13Ik .twXk19 .ZK9snE { width: var(--item-size); height: var(--item-size); }
+@media (forced-colors: active) {
+  .w4DepW .tN_ggS .re13Ik .twXk19 { outline-offset: 0px; outline: buttontext solid 2px; }
+  .w4DepW .tN_ggS .re13Ik .twXk19:hover { outline-offset: -2px; outline: highlight solid 3px; }
+  .w4DepW .tN_ggS .re13Ik .twXk19:focus, .w4DepW .tN_ggS .re13Ik .twXk19:focus-visible { outline-offset: 1px; outline: highlight solid 3px !important; }
+}
+.w4DepW .tN_ggS { white-space: nowrap; width: 100%; height: 100%; position: absolute; }
+body.device-mobile-optimized .w4DepW .tN_ggS, :host(.device-mobile-optimized) .w4DepW .tN_ggS { white-space: normal; }
